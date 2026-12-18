@@ -1,32 +1,52 @@
+
 <!DOCTYPE html>
 <html lang="en">
 
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
     <title>UBR Translator</title>
+
     <link rel="stylesheet" href="style.css">
+
     <link rel="preconnect" href="https://fonts.googleapis.com">
+
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
 </head>
 
 <body>
 
     <div class="app">
 
+        <!-- HEADER -->
+
         <header>
+
             <div class="logo">UBR<span>.</span></div>
+
             <h1>Language Translator</h1>
+
             <p>Break language barriers. Connect with the world.</p>
+
         </header>
 
+
+        <!-- TRANSLATOR -->
+
         <main class="translator">
+
+            <!-- LANGUAGE SELECTORS -->
 
             <div class="languages">
 
                 <div class="language-box">
+
                     <select id="fromLang">
+
                         <option value="auto">Detect Language</option>
+
                         <option value="en">English</option>
                         <option value="ur">Urdu</option>
                         <option value="ar">Arabic</option>
@@ -40,14 +60,29 @@
                         <option value="ja">Japanese</option>
                         <option value="ko">Korean</option>
                         <option value="ru">Russian</option>
+
+                        <option value="special">★ Special (Secret Code)</option>
+
                     </select>
+
                 </div>
 
-                <button class="swap" id="swapBtn">⇄</button>
+
+                <!-- SWAP BUTTON -->
+
+                <button class="swap" id="swapBtn" title="Swap Languages">
+
+                    ⇄
+
+                </button>
+
 
                 <div class="language-box">
+
                     <select id="toLang">
+
                         <option value="ur">Urdu</option>
+
                         <option value="en">English</option>
                         <option value="ar">Arabic</option>
                         <option value="hi">Hindi</option>
@@ -60,50 +95,119 @@
                         <option value="ja">Japanese</option>
                         <option value="ko">Korean</option>
                         <option value="ru">Russian</option>
+
+                        <option value="special">★ Special (Secret Code)</option>
+
                     </select>
+
                 </div>
 
             </div>
+
+
+            <!-- TEXT BOXES -->
 
             <div class="text-area">
 
+                <!-- INPUT -->
+
                 <div class="input-box">
-                    <textarea id="inputText" placeholder="Enter text to translate..."></textarea>
+
+                    <textarea
+                        id="inputText"
+                        maxlength="5000"
+                        placeholder="Enter text to translate..."
+                    ></textarea>
+
                     <div class="bottom">
+
                         <span id="counter">0 / 5000</span>
-                        <button id="speakInput">🔊</button>
+
+                        <button id="speakInput" title="Listen to input">
+
+                            🔊
+
+                        </button>
+
                     </div>
+
                 </div>
 
+
+                <!-- OUTPUT -->
+
                 <div class="output-box">
-                    <textarea id="outputText" placeholder="Translation will appear here..." readonly></textarea>
+
+                    <textarea
+                        id="outputText"
+                        placeholder="Translation will appear here..."
+                        readonly
+                    ></textarea>
+
                     <div class="bottom">
+
                         <span id="status">Ready to translate</span>
+
                         <div>
-                            <button id="copyBtn">Copy</button>
-                            <button id="speakOutput">🔊</button>
+
+                            <button id="copyBtn" title="Copy translation">
+
+                                Copy
+
+                            </button>
+
+                            <button id="speakOutput" title="Listen to translation">
+
+                                🔊
+
+                            </button>
+
                         </div>
+
                     </div>
+
                 </div>
 
             </div>
 
+
+            <!-- TRANSLATE BUTTON -->
+
             <button class="translate-btn" id="translateBtn">
+
                 Translate Now →
+
             </button>
+
+
+            <!-- MESSAGE -->
 
             <p class="message" id="message"></p>
 
+
         </main>
 
+
+        <!-- FOOTER -->
+
         <footer>
-            <p>Designed & Developed by <strong>Umar Bin Riaz</strong></p>
+
+            <p>
+                Designed & Developed by
+                <strong>Umar Bin Riaz</strong>
+            </p>
+
             <span>UBR TRANSLATOR © 2026</span>
+
         </footer>
 
     </div>
 
+
+    <!-- JAVASCRIPT -->
+
     <script src="script.js"></script>
+
 </body>
 
 </html>
