@@ -237,3 +237,91 @@ footer span {
         flex-shrink: 0;
     }
 }
+
+/* THEME TOGGLE */
+
+.theme-toggle {
+    margin: 0 auto 20px;
+    display: block;
+    padding: 10px 18px;
+    border: 1px solid #34415e;
+    border-radius: 30px;
+    background: #202a40;
+    color: #fff;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.theme-toggle:hover {
+    background: #6c63ff;
+    border-color: #6c63ff;
+}
+
+/* LIGHT THEME */
+
+body.light-theme {
+    background: #f1f3f9;
+    color: #171b2a;
+}
+
+body.light-theme header p,
+body.light-theme footer {
+    color: #687087;
+}
+
+body.light-theme footer strong {
+    color: #171b2a;
+}
+
+body.light-theme .translator {
+    background: #ffffff;
+    border-color: #dce1ec;
+    box-shadow: 0 10px 35px #0000000a;
+}
+
+body.light-theme select,
+body.light-theme .input-box,
+body.light-theme .output-box {
+    background: #f4f6fb;
+    border-color: #dce1ec;
+    color: #171b2a;
+}
+
+body.light-theme textarea {
+    color: #171b2a;
+}
+
+body.light-theme textarea::placeholder {
+    color: #9299aa;
+}
+
+body.light-theme .bottom {
+    color: #687087;
+}
+
+body.light-theme .bottom button {
+    background: #e4e8f1;
+    color: #171b2a;
+}
+
+body.light-theme .bottom button:hover {
+    background: #6c63ff;
+    color: white;
+}
+
+body.light-theme .theme-toggle {
+    background: #ffffff;
+    color: #171b2a;
+    border-color: #dce1ec;
+}
+
+body.light-theme .theme-toggle:hover {
+    background: #6c63ff;
+    color: white;
+}
+
+body.light-theme .message {
+    color: #687087;
+} 

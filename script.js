@@ -291,3 +291,39 @@ document.getElementById("speakInput").addEventListener("click", function () {
 document.getElementById("speakOutput").addEventListener("click", function () {
     speak(outputText.value, toLang.value);
 });
+
+// LIGHT / DARK THEME
+
+var themeToggle = document.getElementById("themeToggle");
+
+// Load saved theme
+
+var savedTheme = localStorage.getItem("ubr-theme");
+
+if (savedTheme === "light") {
+    document.body.classList.add("light-theme");
+    themeToggle.innerText = "🌙 Dark Mode";
+} else {
+    themeToggle.innerText = "☀ Light Mode";
+}
+
+// Toggle theme
+
+themeToggle.addEventListener("click", function () {
+
+    document.body.classList.toggle("light-theme");
+
+    if (document.body.classList.contains("light-theme")) {
+
+        localStorage.setItem("ubr-theme", "light");
+        themeToggle.innerText = "🌙 Dark Mode";
+
+    } else {
+
+        localStorage.setItem("ubr-theme", "dark");
+        themeToggle.innerText = "☀ Light Mode";
+
+    }
+
+});
+ 
